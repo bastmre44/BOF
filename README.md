@@ -1,5 +1,6 @@
 
-# Proyecto BOF - Backend (Django + DRF) & Frontend (Vue)
+# Proyecto BOF - Backend (Django + DRF) & Frontend (Vue).
+
 
 Este proyecto es una aplicación web compuesta por un backend en Django con Django Rest Framework y un frontend hecho en Vue.js. Utiliza PostgreSQL como base de datos y está completamente dockerizado para facilitar su despliegue y ejecución.
 
